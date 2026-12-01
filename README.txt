@@ -1,0 +1,2 @@
+PokéControl 1.0 – erster PWA-Build
+Alle Dateien gemeinsam auf einem statischen HTTPS-Webhost veröffentlichen. Safari: URL öffnen, Teilen, Zum Home-Bildschirm. Offline nach erfolgreichem Erstaufruf. Daten lokal im Browser; regelmäßig JSON exportieren. Keine Live-Datenbank, Preis-API, automatische Bilderkennung oder XLSX-Unterstützung. CSV ist einfaches Semikolonformat ohne eingebettete Trennzeichen. Soll-Listen manuell importieren. Preise und Historie manuell. Kein iOS-Gerätetest durchgeführt.
